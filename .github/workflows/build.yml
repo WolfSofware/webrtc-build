@@ -26,6 +26,7 @@ on:
       - daily
     tags:
       - '*'
+      - '!wolf-*'
 
 permissions:
   packages: write
